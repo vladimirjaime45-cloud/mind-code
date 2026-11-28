@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://vladimirjaime45-cloud.github.io/mind-code/sitemap.xml
